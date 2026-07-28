@@ -23,12 +23,30 @@
 
 // Async /Await
 
-console.log("1");
-async function test(){
-    console.log("2");
-    await console.log("3");
-    console.log("4");
+// console.log("1");
+// async function test(){
+//     console.log("2");
+//     await console.log("3");
+//     console.log("4");
 
-}
-test();
-console.log("5");
+// }
+// test();
+// console.log("5");
+//Create promises that will print username and password using resolve and if username and password not found then it will call reject state and print ERROR.......
+new Promise((resolve, reject) => {
+    setTimeout(function () {
+        let err = false;
+
+        if (!err) {
+            resolve("Username: ABC, Password: 12233");
+        } else {
+            reject("ERROR... Data failed");
+        }
+    }, 1000);
+})
+.then((data) => {
+    console.log(data);
+})
+.catch((error) => {
+    console.log(error);
+});
