@@ -51,22 +51,60 @@
 //     console.log(error);
 // });
 
-async function test() {
-    console.log("Message: 2");
+// async function test() {
+//     console.log("Message: 2");
 
-    const response = await fetch("./student.json");
-    const stdn = await response.json();
+//     const response = await fetch("./student.json");
+//     const stdn = await response.json();
 
-    console.log("Message: 3");
+//     console.log("Message: 3");
 
-    return stdn;
-}
+//     return stdn;
+// }
 
 
-test()
-    .then((data) => {
-        console.log(data);
-    })
-    .catch((error) => {
-        console.log("ERROR:", error);
-    });
+// test()
+//     .then((data) => {
+//         console.log(data);
+//     })
+//     .catch((error) => {
+//         console.log("ERROR:", error);
+//     });              //To study as it is incorrect
+                    
+//     const fs = require("fs");
+
+// function getStudent() {
+//     return new Promise((resolve, reject) => {
+//         fs.readFile("./student.json", "utf-8", (err, data) => {
+//             if (err) {
+//                 reject(err);
+//             } else {
+//                 resolve(JSON.parse(data));
+//             }
+//         });
+//     });
+// }
+
+// async function test() {
+//     console.log("Message: 2");
+
+//     const stdn = await getStudent();
+
+//     console.log(stdn);
+//     return stdn;
+// }
+
+// test().catch(err => console.log("ERROR:", err));
+
+// const fs = require("fs").promises;
+
+// async function readfile() {
+//     try {
+//         const data = await fs.readFile("example.txt", "utf8");
+//         console.log(data);
+//     } catch (error) {
+//         console.log("Error:", error);
+//     }
+// }
+
+// readfile();
