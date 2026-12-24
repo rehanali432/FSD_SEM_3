@@ -8,6 +8,11 @@ import RegisterPage from "./pages/RegisterPage";
 import DashboardPage from "./pages/DashboardPage";
 import CoursesPage from "./pages/CoursesPage";
 import CourseDetailPage from "./pages/CourseDetailPage";
+import AssignmentsPage from "./pages/AssignmentsPage";
+import TasksPage from "./pages/TasksPage";
+import ResourcesPage from "./pages/ResourcesPage";
+import ProfilePage from "./pages/ProfilePage";
+import AdminPage from "./pages/AdminPage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 export default function App() {
@@ -25,6 +30,14 @@ export default function App() {
                 <Route path="/dashboard" element={<DashboardPage />} />
                 <Route path="/courses" element={<CoursesPage />} />
                 <Route path="/courses/:id" element={<CourseDetailPage />} />
+                <Route path="/assignments" element={<AssignmentsPage />} />
+                <Route path="/tasks" element={<TasksPage />} />
+                <Route path="/resources" element={<ResourcesPage />} />
+                <Route path="/profile" element={<ProfilePage />} />
+
+                <Route element={<ProtectedRoute requireAdmin />}>
+                  <Route path="/admin" element={<AdminPage />} />
+                </Route>
               </Route>
             </Route>
 
