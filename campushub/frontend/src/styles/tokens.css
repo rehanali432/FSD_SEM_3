@@ -1,0 +1,53 @@
+:root {
+  /* Color Palette — Warm Editorial Paper & Academic Ink */
+  --bg-canvas: #f7f5f0;
+  --bg-surface: #ffffff;
+  --bg-muted: #efece6;
+  --bg-subtle: #faf9f6;
+
+  --ink-primary: #18212b;
+  --ink-secondary: #52606d;
+  --ink-muted: #7b8794;
+
+  --border-hairline: #e2ddd4;
+  --border-strong: #cbc4b8;
+
+  /* Brand & Semantic Accents */
+  --accent-primary: #14534d;
+  --accent-primary-hover: #0f3f3a;
+  --accent-tint: #e6f2f0;
+  --accent-amber: #b45309;
+  --accent-amber-bg: #fef3c7;
+  --accent-danger: #b91c1c;
+  --accent-danger-bg: #fee2e2;
+  --accent-success: #166534;
+  --accent-success-bg: #dcfce7;
+  --accent-info: #1d4ed8;
+  --accent-info-bg: #dbeafe;
+
+  /* Typography */
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Radius & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-drawer: -12px 0 32px rgba(24, 33, 43, 0.08);
+  --shadow-modal: 0 18px 42px rgba(24, 33, 43, 0.14);
+
+  /* Layout */
+  --sidebar-width: 244px;
+  --topbar-height: 60px;
+}
