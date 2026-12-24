@@ -38,11 +38,19 @@ if (env.nodeEnv === "development") {
 }
 
 // Ensure MongoDB is connected in serverless runtimes before API routes execute
-app.use("/api", async (_req, _res, next) => {
+app.use("/api", async (req, _res, next) => {
   if (mongoose.connection.readyState !== 1 && env.mongoUri) {
+    if (req.path === "/health") {
+      try {
+        await connectDatabase();
+      } catch {
+        // Let /api/health report 503 degraded state cleanly instead of 500
+      }
+      return next();
+    }
     await connectDatabase();
   }
-  next();
+  return next();
 });
 
 app.get("/", (_req, res) => {
