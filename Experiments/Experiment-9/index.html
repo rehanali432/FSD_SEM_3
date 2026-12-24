@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experiment 9 — Semantic HTML5 &amp; CSS3 Layout</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div>
+          <p class="eyebrow">FSD EXPERIMENT 09</p>
+          <h1>Semester 3 Course Timetable</h1>
+        </div>
+        <nav aria-label="Page sections" class="nav-links">
+          <a href="#subjects">Subjects</a>
+          <a href="#schedule">Schedule</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="subjects" aria-labelledby="subjects-heading">
+        <h2 id="subjects-heading">Core Subjects</h2>
+        <div class="subject-grid">
+          <article class="subject-card">
+            <span class="code">KCS-301</span>
+            <h3>Data Structures</h3>
+            <p>Trees, graphs, asymptotic analysis, and sorting algorithms.</p>
+          </article>
+          <article class="subject-card">
+            <span class="code">KFS-302</span>
+            <h3>Full Stack Development</h3>
+            <p>HTML, CSS, JavaScript, Node.js, Express, MongoDB, and React.</p>
+          </article>
+          <article class="subject-card">
+            <span class="code">KCS-303</span>
+            <h3>Computer Organization</h3>
+            <p>CPU pipelining, instruction sets, and memory hierarchy.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="schedule" aria-labelledby="schedule-heading">
+        <h2 id="schedule-heading">Lab Schedule</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Subject</th>
+                <th>Lab Room</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>Full Stack Development</td>
+                <td>CS-Lab 2</td>
+                <td>10:00 – 12:00</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>Data Structures</td>
+                <td>CS-Lab 1</td>
+                <td>14:00 – 16:00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Built with Semantic HTML5 &amp; Responsive CSS3</div>
+    </footer>
+  </body>
+</html>
