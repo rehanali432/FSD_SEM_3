@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experiment 10 — DOM Study Checklist</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; background: #f7f5f0; color: #18212b; }
+      form { display: flex; gap: 8px; margin-bottom: 16px; }
+      input { flex: 1; padding: 9px 12px; border: 1px solid #cbc4b8; border-radius: 6px; }
+      button { padding: 9px 14px; border: none; border-radius: 6px; background: #14534d; color: #fff; cursor: pointer; }
+      ul { list-style: none; padding: 0; background: #fff; border: 1px solid #e2ddd4; border-radius: 8px; }
+      li { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid #e2ddd4; }
+      li:last-child { border-bottom: none; }
+      .done { text-decoration: line-through; color: #7b8794; }
+    </style>
+  </head>
+  <body>
+    <h1>DOM Manipulation Lab</h1>
+    <p id="statusText">0 tasks remaining</p>
+
+    <form id="taskForm">
+      <input id="taskInput" type="text" placeholder="Add study task..." required />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="taskList"></ul>
+
+    <script src="./domTracker.js"></script>
+  </body>
+</html>
