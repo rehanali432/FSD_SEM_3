@@ -1,17 +1,29 @@
 {
-  "name": "fsd",
+  "name": "fsd-sem-3",
   "version": "1.0.0",
-  "description": "",
-  "main": "app.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "description": "Full Stack Development (Semester 3) coursework repository and CampusHub MERN Academic Management System",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/rehanali432/FSD_SEM_3.git"
   },
-  "keywords": [],
-  "author": "",
+  "scripts": {
+    "install:all": "npm --prefix campushub/backend install && npm --prefix campushub/frontend install",
+    "dev:backend": "npm --prefix campushub/backend run dev",
+    "dev:frontend": "npm --prefix campushub/frontend run dev",
+    "build:frontend": "npm --prefix campushub/frontend run build",
+    "lint:frontend": "npm --prefix campushub/frontend run lint",
+    "test:backend": "npm --prefix campushub/backend test",
+    "seed:backend": "npm --prefix campushub/backend run seed"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs",
+    "fsd"
+  ],
+  "author": "Rehan2306",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
