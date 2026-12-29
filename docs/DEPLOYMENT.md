@@ -24,11 +24,17 @@ CampusHub separates the React SPA (`campushub/frontend`) and Express REST API (`
   - `JWT_EXPIRES_IN=7d`
   - `CLIENT_ORIGIN=https://<your-frontend-domain>.vercel.app`
 
-### Option B: Render Web Service (Root Directory: `campushub/backend`)
-- `render.yaml` is included in `campushub/backend/render.yaml`.
-- Build Command: `npm install`
-- Start Command: `npm start`
+### Option B: Render Web Service & Full-Stack Blueprint
+- Single backend blueprint: `campushub/backend/render.yaml`.
+- Full-stack Docker + Static Render blueprint: `campushub/render.yaml` (`campushub-backend` via Docker `campushub/backend/Dockerfile` + `campushub-frontend` static Vite build with SPA rewrite).
 - Health Check Path: `/api/health`
+
+### Option C: Local Docker Compose (Full Stack + MongoDB)
+```bash
+cd campushub
+docker compose up --build
+```
+Starts MongoDB (`27017`), Express API (`5000`), and Nginx-served React frontend (`5173`).
 
 ## 3. Frontend Deployment (Vercel — Root Directory: `campushub/frontend`)
 
