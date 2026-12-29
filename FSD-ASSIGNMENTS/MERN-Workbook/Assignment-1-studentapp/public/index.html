@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f7f5f0;
+        color: #18212b;
+        margin: 0;
+        padding: 40px 16px;
+      }
+      .card {
+        max-width: 440px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e2ddd4;
+        border-radius: 10px;
+        padding: 28px;
+      }
+      h2 {
+        margin: 0 0 6px;
+        font-size: 22px;
+      }
+      p.sub {
+        margin: 0 0 20px;
+        color: #52606d;
+        font-size: 14px;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        font-size: 13.5px;
+        margin-bottom: 6px;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 9px 12px;
+        margin-bottom: 14px;
+        border: 1px solid #cbc4b8;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+      button {
+        width: 100%;
+        padding: 10px 14px;
+        border: none;
+        border-radius: 6px;
+        background: #14534d;
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #0f3f3a;
+      }
+      .footer-link {
+        display: inline-block;
+        margin-top: 14px;
+        font-size: 13.5px;
+        color: #14534d;
+        text-decoration: none;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h2>Student Registration Form</h2>
+      <p class="sub">Assignment 1 — Express, MongoDB &amp; Mongoose</p>
+
+      <form action="/add-student" method="POST">
+        <label for="name">Name:</label>
+        <input id="name" type="text" name="name" placeholder="Enter student name" required />
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" placeholder="student@example.com" required />
+
+        <label for="rollno">Roll Number:</label>
+        <input id="rollno" type="number" name="rollno" placeholder="e.g. 101" required />
+
+        <button type="submit">Save Student</button>
+      </form>
+
+      <a class="footer-link" href="/students">View Registered Students →</a>
+    </main>
+  </body>
+</html>
