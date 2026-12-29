@@ -1,0 +1,19 @@
+{
+  "name": "exp9-express-mongodb-students",
+  "version": "1.0.0",
+  "description": "25VA351 Experiment 9: Express and MongoDB Students REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "mongoose": "^8.13.2"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0"
+  }
+}
