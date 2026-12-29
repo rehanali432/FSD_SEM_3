@@ -92,7 +92,7 @@ FSD/
 ├── Class.work/                  # Preserved Node.js & Express classwork
 ├── Express HTML/                # Preserved Express static HTML exercise
 ├── Express React/               # Preserved Product Management practice app
-├── FSD-ASSIGNMENTS/             # Preserved Assignments 2-5 & Product API
+├── FSD-ASSIGNMENTS/             # Preserved Assignments 2-5, Product API & MERN-Workbook (1-4)
 ├── FSD-TEST/                    # Preserved semester lab tests
 ├── HTTP Module/                 # Preserved Node core HTTP exercises
 ├── Product Rest Api/            # Preserved Product REST demo
