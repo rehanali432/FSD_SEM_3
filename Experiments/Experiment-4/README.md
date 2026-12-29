@@ -1,4 +1,20 @@
-# Experiment 4: Asynchronous Node.js Streams and HTTP Query Routing
+# Experiment 4: Basic GraphQL API (`express-graphql`) & Node.js Streams
+
+## Part A — 25VA351 Syllabus: Basic GraphQL API (`graphql/`)
+- **Objective:** Set up a GraphQL API using Express (`express@4`), `graphql`, and `express-graphql` with GraphiQL enabled and `addStudent` mutation support.
+- **Source Code:** [graphql/server.js](./graphql/server.js)
+- **Run & Test:**
+  ```bash
+  cd graphql
+  npm install
+  npm test
+  node server.js
+  ```
+  Open http://localhost:4000/graphql and run `{ hello }` or `{ students { id name course } }`.
+
+---
+
+## Part B — Asynchronous Node.js Streams and HTTP Query Routing
 
 ## Objective
 To understand Node.js readable/writable file streams for handling data efficiently in chunks and implement URL query-parameter parsing in the built-in `http` module.
