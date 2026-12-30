@@ -25,6 +25,14 @@ function getGreetingPrefix() {
   return "Good evening";
 }
 
+function getGreetingName(fullName = "") {
+  const parts = fullName.trim().split(/\s+/).filter(Boolean);
+  if (parts.length >= 2 && /^(dr|prof|mr|ms|mrs)\.?$/i.test(parts[0])) {
+    return `${parts[0]} ${parts[1]}`;
+  }
+  return parts[0] || "Student";
+}
+
 function AgendaSection({ title, items, emptyNote }) {
   if (!items || items.length === 0) {
     return emptyNote ? (
@@ -163,7 +171,7 @@ export default function DashboardPage() {
       <div className="page-header">
         <div>
           <h1 className="page-title">
-            {getGreetingPrefix()}, {user?.name?.split(" ")[0]}
+            {getGreetingPrefix()}, {getGreetingName(user?.name)}
           </h1>
           <p className="page-subtitle">
             <span className="font-mono">{summary.pendingAssignmentsCount}</span> pending assignments

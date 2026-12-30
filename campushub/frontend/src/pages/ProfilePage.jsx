@@ -209,6 +209,7 @@ export default function ProfilePage() {
                   id="curr-pass"
                   type="password"
                   className="input"
+                  autoComplete="current-password"
                   value={passwordForm.currentPassword}
                   onChange={(e) => setPasswordForm((p) => ({ ...p, currentPassword: e.target.value }))}
                   required
@@ -221,6 +222,7 @@ export default function ProfilePage() {
                   id="new-pass"
                   type="password"
                   className="input"
+                  autoComplete="new-password"
                   minLength={6}
                   value={passwordForm.newPassword}
                   onChange={(e) => setPasswordForm((p) => ({ ...p, newPassword: e.target.value }))}
@@ -234,6 +236,7 @@ export default function ProfilePage() {
                   id="conf-pass"
                   type="password"
                   className="input"
+                  autoComplete="new-password"
                   minLength={6}
                   value={passwordForm.confirmPassword}
                   onChange={(e) => setPasswordForm((p) => ({ ...p, confirmPassword: e.target.value }))}

@@ -165,6 +165,7 @@ export default function RegisterPage() {
                 type="password"
                 className="input"
                 placeholder="At least 6 characters"
+                autoComplete="new-password"
                 value={form.password}
                 onChange={(e) => updateField("password", e.target.value)}
                 minLength={6}

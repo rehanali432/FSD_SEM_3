@@ -13,10 +13,13 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: var(--space-5);
   position: fixed;
   top: 0;
   bottom: 0;
   left: 0;
+  height: 100dvh;
+  overflow-y: auto;
   z-index: 40;
   padding: var(--space-5) var(--space-4);
 }
