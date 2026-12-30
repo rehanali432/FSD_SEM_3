@@ -16,15 +16,19 @@ export async function connectDatabase(customUri) {
     return mongoose.connection;
   }
 
+  // Share only an active connecting attempt; never reuse a stale promise after disconnect
+  if (mongoose.connection.readyState !== 2) {
+    cachedConnectionPromise = null;
+  }
+
   if (!cachedConnectionPromise) {
     cachedConnectionPromise = mongoose
       .connect(uri, {
-        serverSelectionTimeoutMS: 8000,
+        serverSelectionTimeoutMS: 10000,
       })
       .then((mongooseInstance) => mongooseInstance.connection)
-      .catch((error) => {
+      .finally(() => {
         cachedConnectionPromise = null;
-        throw error;
       });
   }
 
