@@ -10,9 +10,7 @@ CampusHub is a complete **MERN stack** (MongoDB, Express.js, React, Node.js) aca
 
 - **Frontend Web App (Vercel):** https://campushub-web-dun.vercel.app
 - **Backend REST API (Vercel):** https://campushub-api-six.vercel.app
-- **Backend Health Check:** https://campushub-api-six.vercel.app/api/health
-
-> **Note on Production Database:** Once `MONGODB_URI` (MongoDB Atlas) is added to the backend environment variables, `/api/health` transitions from `503 degraded` to `200 ok` with `"database": "connected"`.
+- **Backend Health Check (Verified `200 OK`, MongoDB Atlas connected):** https://campushub-api-six.vercel.app/api/health
 
 ---
 
@@ -105,7 +103,23 @@ See [Experiments/README.md](./Experiments/README.md) for the complete index of a
 
 ## Screenshots
 
-*(Verified local/production UI screenshots will be attached in `docs/screenshots/` during final browser QA.)*
+### Sign In
+![CampusHub Login](./docs/screenshots/login.png)
+
+### Student Today Dashboard & Weekly Agenda
+![CampusHub Dashboard](./docs/screenshots/dashboard.png)
+
+### Courses & Syllabi Directory
+![CampusHub Courses](./docs/screenshots/courses.png)
+
+### Assignments Ledger & Submission Drawer
+![CampusHub Assignments Drawer](./docs/screenshots/assignments-drawer.png)
+
+### Study Notes & Resource Library
+![CampusHub Study Notes](./docs/screenshots/study-notes.png)
+
+### Admin Console & Submission Grading
+![CampusHub Admin Console](./docs/screenshots/admin-console.png)
 
 ---
 
